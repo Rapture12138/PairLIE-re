@@ -98,12 +98,12 @@ C1 阈值取 0.05 而非 0.01：实测 `no_p` 在 ep20 时 `R.mean≈0.065`（PS
 | 脚本 | 用途 |
 |---|---|
 | `run_experiments.py` | 批量 eval + 指标 + 写 CSV，支持 LOL / SICE，一条命令出表 |
-| `measure_deltae.py` | 手写 CIEDE2000（`colour` / `skimage` 均未安装，不引新依赖） |
+| `measure_deltae.py` | 手写 CIEDE2000，不引新依赖 |
 | `eval_trend.py` | 全检查点批量评估 + 画 PSNR/SSIM/LPIPS 趋势图 |
 | `make_compare.py` | 生成定性对比图与消融柱状图 |
 | `check_dataset.py` | 数据集结构校验（对照三个硬编码路径要求逐项检查） |
 | `run_ablations.py` | 并行跑多个消融，各自独立显存 |
-| `wait_and_eval.py` | 等主训练完成后自动评估 |
+| `wait_and_eval.py` | 主训练结束后自动评估 |
 | `bench_train.py` | 训练耗时估算 |
 
 ---
